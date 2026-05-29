@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Bartosz Opioła">
+  <meta name="description" content="Portfolio Bartosza Opioły - student Informatyki i Ekonometrii na AGH">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bartosz Opioła - Portfolio</title>
+  <link rel="icon" href="Images/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bartosz Opioła — Portfolio">
+  <meta property="og:description" content="Student Informatyki i Ekonometrii na AGH. Analityka finansowa, ML, rynki kapitałowe.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Styles/styles.css" />
+</head>
+<body>
+
+<header>
+  <nav id="main-nav" aria-label="Główna nawigacja">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="Images/favicon.svg" alt="" class="nav-logo-img">
+        <span class="nav-logo-text">Bartosz Opioła</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#o-mnie" data-i18n-pl="O mnie" data-i18n-en="About">O mnie</a></li>
+        <li><a href="#umiejetnosci" data-i18n-pl="Umiejętności" data-i18n-en="Skills">Umiejętności</a></li>
+        <li><a href="#projekty" data-i18n-pl="Projekty" data-i18n-en="Projects">Projekty</a></li>
+        <li><a href="#kontakt" data-i18n-pl="Kontakt" data-i18n-en="Contact">Kontakt</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" aria-label="Switch language">EN</button>
+        <button class="nav-toggle" aria-label="Otwórz menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h1
+      data-i18n-pl="Cześć, jestem Bartosz — łączę technologie z finansami."
+      data-i18n-en="Hi, I'm Bartosz — I bridge technology and finance."
+    >Cześć, jestem Bartosz — łączę technologie z finansami.</h1>
+    <p class="hero-subtitle"
+      data-i18n-pl="Student Informatyki i Ekonometrii na AGH | Analityk danych z pasją do rynków kapitałowych"
+      data-i18n-en="Information Technology &amp; Econometrics student at AGH | Data analyst passionate about capital markets"
+    >Student Informatyki i Ekonometrii na AGH | Analityk danych z pasją do rynków kapitałowych</p>
+    <a href="#projekty" class="cta-button"
+      data-i18n-pl="Zobacz moje projekty"
+      data-i18n-en="See my projects"
+    >Zobacz moje projekty</a>
+  </div>
+</section>
+
+<div class="container-main container">
+
+  <hr>
+
+  <section id="o-mnie" class="container">
+    <h2 data-i18n-pl="O mnie" data-i18n-en="About Me">O mnie</h2>
+    <p
+      data-i18n-pl="Jestem studentem Informatyki i Ekonometrii na Wydziale Zarządzania AGH w Krakowie. Rozwijam się w kierunku analityki finansowej — interesuję się zastosowaniem uczenia maszynowego i analizy danych do modelowania rynków kapitałowych. Łączę solidne podstawy programistyczne z wiedzą ekonomiczną, co pozwala mi budować rozwiązania na styku technologii i finansów."
+      data-i18n-en="I study Computer Science &amp; Econometrics at the Faculty of Management, AGH University in Kraków. My focus is financial analytics — applying machine learning and data analysis to capital market modelling. I combine strong programming foundations with economic knowledge to build solutions at the intersection of technology and finance."
+    >
+      Jestem studentem Informatyki i Ekonometrii na Wydziale Zarządzania AGH w Krakowie.
+      Rozwijam się w kierunku analityki finansowej — interesuję się zastosowaniem uczenia
+      maszynowego i analizy danych do modelowania rynków kapitałowych.
+      Łączę solidne podstawy programistyczne z wiedzą ekonomiczną,
+      co pozwala mi budować rozwiązania na styku technologii i finansów.
+    </p>
+
+    <div class="cards-wrapper">
+
+      <!-- Karta 1: Zdjęcie — bez zmian -->
+      <div class="card">
+        <img src="Images/profile_pic.png" alt="Zdjęcie profilowe Bartosz Opioła" loading="lazy">
+        <p>Bartosz Opioła</p>
+      </div>
+
+      <!-- Karta 2: Doświadczenie zawodowe -->
+      <div class="card">
+        <span class="card-icon" aria-hidden="true">💼</span>
+        <h3 data-i18n-pl="Doświadczenie zawodowe" data-i18n-en="Work Experience">Doświadczenie zawodowe</h3>
+        <p data-i18n-pl="Stażysta — Global Performance Measurement" data-i18n-en="Intern — Global Performance Measurement">Stażysta — Global Performance Measurement</p>
+      </div>
+
+      <!-- Karta 3: Edukacja -->
+      <div class="card">
+        <span class="card-icon" aria-hidden="true">🎓</span>
+        <h3 data-i18n-pl="Edukacja" data-i18n-en="Education">Edukacja</h3>
+        <p data-i18n-pl="Informatyka i Ekonometria, Wydział Zarządzania AGH w Krakowie" data-i18n-en="Computer Science &amp; Econometrics, Faculty of Management, AGH University, Kraków">Informatyka i Ekonometria, Wydział Zarządzania AGH w Krakowie</p>
+        <span class="card-badge" data-i18n-pl="II rok" data-i18n-en="2nd year">II rok</span>
+      </div>
+
+      <!-- Karta 4: Specjalizacja -->
+      <div class="card">
+        <span class="card-icon" aria-hidden="true">📊</span>
+        <h3 data-i18n-pl="Specjalizacja" data-i18n-en="Specialisation">Specjalizacja</h3>
+        <div class="tags">
+          <span class="tag" data-i18n-pl="Data Analysis" data-i18n-en="Data Analysis">Data Analysis</span>
+          <span class="tag" data-i18n-pl="Inwestycje" data-i18n-en="Investments">Inwestycje</span>
+          <span class="tag" data-i18n-pl="Rynki kapitałowe" data-i18n-en="Capital Markets">Rynki kapitałowe</span>
+          <span class="tag" data-i18n-pl="Machine Learning" data-i18n-en="Machine Learning">Machine Learning</span>
+          <span class="tag" data-i18n-pl="Python" data-i18n-en="Python">Python</span>
+          <span class="tag" data-i18n-pl="Modelowanie statystyczne" data-i18n-en="Statistical Modelling">Modelowanie statystyczne</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="umiejetnosci" class="container">
+    <h2 data-i18n-pl="Umiejętności" data-i18n-en="Skills">Umiejętności</h2>
+
+    <div class="lists-wrapper">
+      <div>
+        <h3 data-i18n-pl="Języki programowania i technologie" data-i18n-en="Programming languages &amp; technologies">Języki programowania i technologie</h3>
+        <ul>
+          <li>Python</li>
+          <li>R</li>
+          <li>SQL</li>
+          <li>C++ / C#</li>
+          <li>MATLAB</li>
+          <li>HTML / XML</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 data-i18n-pl="Narzędzia i inne" data-i18n-en="Tools &amp; other">Narzędzia i inne</h3>
+        <ul>
+          <li>Excel</li>
+          <li data-i18n-pl="Analiza rynków finansowych" data-i18n-en="Financial market analysis">Analiza rynków finansowych</li>
+          <li data-i18n-pl="Uczenie maszynowe" data-i18n-en="Machine learning">Uczenie maszynowe</li>
+          <li data-i18n-pl="Modelowanie statystyczne / ekonometryczne" data-i18n-en="Statistical / econometric modelling">Modelowanie statystyczne / ekonometryczne</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="projekty" class="container">
+    <h2 data-i18n-pl="Projekty" data-i18n-en="Projects">Projekty</h2>
+
+    <article class="project-card">
+      <h3 data-i18n-pl="ML Scoring Model — Ranking spółek GPW" data-i18n-en="ML Scoring Model — Warsaw Stock Exchange Ranking">ML Scoring Model — Ranking spółek GPW</h3>
+      <p
+        data-i18n-pl="System uczenia maszynowego w Pythonie, który na podstawie wskaźników finansowych i rynkowych tworzy ranking najlepiej zapowiadających się spółek notowanych na Giełdzie Papierów Wartościowych w Warszawie z horyzontem prognozy 1–2 miesięcy."
+        data-i18n-en="A Python machine learning system that ranks the most promising companies listed on the Warsaw Stock Exchange using financial and market indicators, with a 1–2 month forecast horizon."
+      >
+        System uczenia maszynowego w Pythonie, który na podstawie wskaźników finansowych
+        i rynkowych tworzy ranking najlepiej zapowiadających się spółek notowanych na
+        Giełdzie Papierów Wartościowych w Warszawie z horyzontem prognozy 1–2 miesięcy.
+      </p>
+      <h4 data-i18n-pl="Technologie użyte w projekcie:" data-i18n-en="Technologies used:">Technologie użyte w projekcie:</h4>
+      <ol>
+        <li>Python</li>
+      </ol>
+    </article>
+
+    <article class="project-card">
+      <h3 data-i18n-pl="System do planowania podróży" data-i18n-en="Travel Planning System">System do planowania podróży</h3>
+      <p
+        data-i18n-pl="Aplikacja automatyzująca proces planowania podróży — na podstawie preferencji użytkownika generuje spersonalizowany plan wyjazdu dopasowany do jego oczekiwań i budżetu."
+        data-i18n-en="An application that automates travel planning — generating a personalised itinerary based on the user's preferences and budget."
+      >
+        Aplikacja automatyzująca proces planowania podróży — na podstawie preferencji
+        użytkownika generuje spersonalizowany plan wyjazdu dopasowany do jego oczekiwań
+        i budżetu.
+      </p>
+      <h4 data-i18n-pl="Technologie użyte w projekcie:" data-i18n-en="Technologies used:">Technologie użyte w projekcie:</h4>
+      <ol>
+        <li>Python</li>
+      </ol>
+    </article>
+
+    <h3 data-i18n-pl="Zestawienie projektów" data-i18n-en="Project Overview">Zestawienie projektów</h3>
+    <table class="projects-table">
+      <thead>
+        <tr>
+          <th scope="col" data-i18n-pl="Nazwa projektu" data-i18n-en="Project Name">Nazwa projektu</th>
+          <th scope="col" data-i18n-pl="Technologia" data-i18n-en="Technology">Technologia</th>
+          <th scope="col" data-i18n-pl="Obszar" data-i18n-en="Area">Obszar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ML Scoring Model</td>
+          <td>Python</td>
+          <td data-i18n-pl="Finanse / ML" data-i18n-en="Finance / ML">Finanse / ML</td>
+        </tr>
+        <tr>
+          <td data-i18n-pl="System planowania podróży" data-i18n-en="Travel Planning System">System planowania podróży</td>
+          <td>Python</td>
+          <td data-i18n-pl="Aplikacja" data-i18n-en="Application">Aplikacja</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr>
+
+  <section id="kontakt" class="container">
+    <h2 data-i18n-pl="Kontakt" data-i18n-en="Contact">Kontakt</h2>
+    <p data-i18n-pl="Zapraszam do kontaktu:" data-i18n-en="Feel free to reach out:">Zapraszam do kontaktu:</p>
+    <ul>
+      <li><span data-i18n-pl="E-mail (uczelniany):" data-i18n-en="University e-mail:">E-mail (uczelniany):</span> <a href="mailto:bopiola@student.agh.edu.pl">bopiola@student.agh.edu.pl</a></li>
+      <li><span data-i18n-pl="E-mail (prywatny):" data-i18n-en="Personal e-mail:">E-mail (prywatny):</span> <a href="mailto:opiolabartosz.int@gmail.com">opiolabartosz.int@gmail.com</a></li>
+      <li><span data-i18n-pl="GitHub:" data-i18n-en="GitHub:">GitHub:</span> <a href="https://github.com/bartoszopiola" target="_blank" rel="noopener noreferrer">github.com/bartoszopiola</a></li>
+      <li><span data-i18n-pl="LinkedIn:" data-i18n-en="LinkedIn:">LinkedIn:</span> <a href="https://pl.linkedin.com/in/bartosz-opio%C5%82a-4a6a163b3" target="_blank" rel="noopener noreferrer">Bartosz Opioła</a></li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>© 2025, Bartosz Opioła. All rights reserved.</footer>
+
+<button id="back-to-top" aria-label="Powrót na górę" class="back-to-top">↑</button>
+<script src="Scripts/main.js" defer></script>
+
+</body>
+</html>
